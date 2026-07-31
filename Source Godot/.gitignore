@@ -1,0 +1,10 @@
+.godot/
+.godot_user/
+.godot_user_home/
+export/web/
+export/android/
+*.translation
+.import/
+*.apk
+*.aab
+*.pck

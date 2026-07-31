@@ -1,0 +1,199 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/setup.gd" id="1"]
+
+[node name="Setup" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.02, 0.08, 0.05, 0.65)
+
+[node name="Safe" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 12
+
+[node name="Panel" type="PanelContainer" parent="Safe"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+custom_minimum_size = Vector2(780, 0)
+
+[node name="Margin" type="MarginContainer" parent="Safe/Panel"]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 4
+
+[node name="VBox" type="VBoxContainer" parent="Safe/Panel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Header" type="Label" parent="Safe/Panel/Margin/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Game Setup"
+horizontal_alignment = 1
+
+[node name="CoinsChip" type="PanelContainer" parent="Safe/Panel/Margin/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="CoinsLabel" type="Label" parent="Safe/Panel/Margin/VBox/CoinsChip"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Coins: 500"
+horizontal_alignment = 1
+
+[node name="Columns" type="HBoxContainer" parent="Safe/Panel/Margin/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 28
+
+[node name="LeftCol" type="VBoxContainer" parent="Safe/Panel/Margin/VBox/Columns"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.15
+theme_override_constants/separation = 10
+
+[node name="PlayersLab" type="Label" parent="Safe/Panel/Margin/VBox/Columns/LeftCol"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Players"
+
+[node name="PlayersRow" type="HBoxContainer" parent="Safe/Panel/Margin/VBox/Columns/LeftCol"]
+unique_name_in_owner = true
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 8
+
+[node name="KittyRow" type="HBoxContainer" parent="Safe/Panel/Margin/VBox/Columns/LeftCol"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="KittyCheck" type="CheckButton" parent="Safe/Panel/Margin/VBox/Columns/LeftCol/KittyRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Use Kitty"
+
+[node name="TeamsRow" type="HBoxContainer" parent="Safe/Panel/Margin/VBox/Columns/LeftCol"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="TeamsCheck" type="CheckButton" parent="Safe/Panel/Margin/VBox/Columns/LeftCol/TeamsRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Play with Teams"
+
+[node name="TeamLayoutLab" type="Label" parent="Safe/Panel/Margin/VBox/Columns/LeftCol"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "Team layout"
+
+[node name="TeamLayoutRow" type="HBoxContainer" parent="Safe/Panel/Margin/VBox/Columns/LeftCol"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 8
+
+[node name="CashCheck" type="CheckButton" parent="Safe/Panel/Margin/VBox/Columns/LeftCol"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Playing for Cash"
+
+[node name="DenomRow" type="HBoxContainer" parent="Safe/Panel/Margin/VBox/Columns/LeftCol"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="DenomLab" type="Label" parent="Safe/Panel/Margin/VBox/Columns/LeftCol/DenomRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+text = "Stake"
+
+[node name="DenomOption" type="OptionButton" parent="Safe/Panel/Margin/VBox/Columns/LeftCol/DenomRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="RightCol" type="VBoxContainer" parent="Safe/Panel/Margin/VBox/Columns"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.0
+theme_override_constants/separation = 8
+
+[node name="SeatsHeader" type="Label" parent="Safe/Panel/Margin/VBox/Columns/RightCol"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Seats"
+
+[node name="SeatsBox" type="VBoxContainer" parent="Safe/Panel/Margin/VBox/Columns/RightCol"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 6
+
+[node name="WarnLabel" type="Label" parent="Safe/Panel/Margin/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 2
+text = ""
+
+[node name="SummaryLabel" type="Label" parent="Safe/Panel/Margin/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 1
+autowrap_mode = 2
+text = ""
+
+[node name="Buttons" type="HBoxContainer" parent="Safe/Panel/Margin/VBox"]
+layout_mode = 2
+size_flags_vertical = 0
+alignment = 1
+theme_override_constants/separation = 16
+
+[node name="BackButton" type="Button" parent="Safe/Panel/Margin/VBox/Buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(140, 48)
+layout_mode = 2
+text = "Back"
+
+[node name="StartButton" type="Button" parent="Safe/Panel/Margin/VBox/Buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 48)
+layout_mode = 2
+text = "Start Game"
